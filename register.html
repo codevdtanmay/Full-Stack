@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Register - SCCMS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card shadow-lg p-4" style="width: 450px; border-radius: 20px;">
+        
+        <h3 class="text-center mb-4 fw-bold">Create Account</h3>
+
+        <form action="/register" method="POST">
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input type="text" name="name" class="form-control" placeholder="Enter your name" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" name="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Department</label>
+                <select name="department" class="form-select" required>
+                    <option selected disabled>Select Department</option>
+                    <option>CSE</option>
+                    <option>IT</option>
+                    <option>Mechanical</option>
+                    <option>Electrical</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" name="password" class="form-control" placeholder="Create password" required>
+            </div>
+
+            <div class="d-grid">
+                <button type="submit" class="btn btn-success">Register</button>
+            </div>
+
+            <div class="text-center mt-3">
+                <small>Already have an account? 
+                    <a href="login.html">Login</a>
+                </small>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
